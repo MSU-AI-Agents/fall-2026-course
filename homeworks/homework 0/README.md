@@ -1,4 +1,4 @@
-# CSE 491 - AI Agents: Homework 0
+# AI Agents: Homework 0
 
 ## Purpose
 The goal of this assignment is to set up, configure, and deploy the template AI Agent application that we will be building upon for the remainder of the semester. More specifically, the assignment provides step-by-step instructions on:
@@ -50,7 +50,7 @@ We will be using the following tech stack when developing AI Agents this semeste
 
 1. Open the course page: https://github.com/MSU-AI-Agents
 
-2. You should see two projects: `fall-2025-course` and a project named with your `netID`.
+2. You should see two projects: `fall-2026-course` and a project named with your `netID`.
 
    - If you don't see both projects, contact the instructor: ghassem3@msu.edu
 
@@ -60,7 +60,7 @@ We will be using the following tech stack when developing AI Agents this semeste
 
 #### 2.3 Explore the course materials
 
-1. Open the course materials repository: https://github.com/MSU-AI-Agents/fall-2025-course
+1. Open the course materials repository: https://github.com/MSU-AI-Agents/fall-2026-course
 
 2. Review the README.md (and spreadsheet that it links out to)
 
@@ -73,7 +73,7 @@ Open a terminal on your machine and run the following commands:
 
 ```bash
 # course materials repository
-git clone https://github.com/MSU-AI-Agents/fall-2025-course.git
+git clone https://github.com/MSU-AI-Agents/fall-2026-course.git
 
 # your personal course repository (replace <YOUR-NET-ID>)
 git clone https://github.com/MSU-AI-Agents/<YOUR-NETID>.git
@@ -85,7 +85,7 @@ git clone https://github.com/MSU-AI-Agents/<YOUR-NETID>.git
 
 #### 2.5 Test creating and deleting GitHub issues
 
-1. From the issues page: https://github.com/MSU-AI-Agents/fall-2025-course/issues, click **New issue**.
+1. From the issues page: https://github.com/MSU-AI-Agents/fall-2026-course/issues, click **New issue**.
 2. Provide a Title and Description for the issue.
 3. Create the issue.
 4. Close the issue.
@@ -287,5 +287,5 @@ Using a video recording tool of your choice (OBS Studio, Loom, built-in screen r
 
 ### Step 11: Submit your Demo Video
 
-Submit your video using the following [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdBfMvBMgC-xT34M_gv9plffbaf4Kh4LtWTvOsLT9I4RobNZg/viewform?usp=header).
+Submit your video using the following [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSdHPNo8cy6ZtWR2QIcuPu-NRhflDpI3i5kJhjip5kHmX0BL6g/viewform?usp=header).
 

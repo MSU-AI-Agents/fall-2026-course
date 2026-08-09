@@ -1,4 +1,4 @@
-# CSE 491 - AI Agents: Homework 0 Rubric 
+# AI Agents: Homework 0 Rubric 
 
 This assignment is graded on a 100 point scale. The following rubric will be used when grading your submission and accompany homework video: 
 
