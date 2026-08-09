@@ -32,7 +32,7 @@ We will be using the following tech stack when developing AI Agents this semeste
 
 1. Visit the course channel: https://www.youtube.com/@ghassemi
 
-2. Subscribe to receive new lecture notifications, or you can just visit the [course calendar](https://docs.google.com/spreadsheets/d/14nQ43wy09sFn21ckNjBMyGT65enpqSLj73ezvqpVr78/edit?gid=475728874#gid=475728874) for links to lectures as they are released this semester.
+2. Subscribe to receive new lecture notifications, or you can just visit the [course calendar](https://docs.google.com/spreadsheets/d/18_Ps_EKJIgB0bTt-EaBv0hRBSZ0HclJ1uxLj_oGV81o/edit?usp=sharing) for links to lectures as they are released this semester.
 
    
 
