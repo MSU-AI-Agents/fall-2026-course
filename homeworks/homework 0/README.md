@@ -208,7 +208,7 @@ docker rm -f -v $(docker ps -aq); docker rmi -f $(docker images -q); docker volu
 
 #### 6.2 Access the local web application through the browser
 
-You can view the deployed web application at the following address on your browser: [0.0.0.0:8080](http://0.0.0.0:8080). The web application I've provided includes several key features that you should test:
+You can view the deployed web application at the following address on your browser: [0.0.0.0:8080](http://0.0.0.0:8080) or [localhost:8080](http://localhost:8080). The web application I've provided includes several key features that you should test:
 
 1. **Homepage**: Navigate to the homepage and verify it loads correctly
 2. **Resume Page**: Navigate to the AI Agents tab, and click through to the AI resume.
