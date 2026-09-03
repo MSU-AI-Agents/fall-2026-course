@@ -131,7 +131,7 @@ Make sure the docker desktop client is open on your machine.
 ```env
 # OpenAI Configuration
 OPENAI_API_KEY=<INSERT YOUR KEY HERE>
-OPENAI_MODEL=gpt-3.5-turbo
+OPENAI_MODEL=gpt-5.4-mini
 OPENAI_MAX_TOKENS=4000
 OPENAI_TEMPERATURE=0.7
 OPENAI_MAX_CONVERSATION_HISTORY=1
